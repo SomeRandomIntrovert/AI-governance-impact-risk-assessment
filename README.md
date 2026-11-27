@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/project-banner.svg" alt="AI Governance and Impact Risk Assessment project banner" width="100%" />
+</p>
+
 # AI Governance & Impact Risk Assessment
 
 An independent portfolio project demonstrating how AI governance principles can be translated into a structured organizational assessment approach.
@@ -26,6 +30,7 @@ The workbook is designed to support iterative assessment. Ratings and conclusion
 The public documentation explains the framework at a conceptual level without publishing the proprietary workbook or its implementation:
 
 - [Framework overview](docs/framework-overview.md)
+- [Architecture and assessment flow](docs/architecture.md)
 - [Assessment methodology](docs/assessment-methodology.md)
 - [Governance frameworks and regulatory references](docs/governance-frameworks.md)
 - [Amazon recruitment AI case study](docs/case-study-amazon-recruitment-ai.md)

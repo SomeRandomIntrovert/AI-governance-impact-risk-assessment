@@ -21,6 +21,16 @@ I designed an Excel-based assessment workbook to support this process. The workb
 
 The workbook is designed to support iterative assessment. Ratings and conclusions may change as evidence emerges, systems change, incidents occur or controls are tested.
 
+## Project documentation
+
+The public documentation explains the framework at a conceptual level without publishing the proprietary workbook or its implementation:
+
+- [Framework overview](docs/framework-overview.md)
+- [Assessment methodology](docs/assessment-methodology.md)
+- [Governance frameworks and regulatory references](docs/governance-frameworks.md)
+- [Amazon recruitment AI case study](docs/case-study-amazon-recruitment-ai.md)
+- [Documentation index](docs/README.md)
+
 ## Frameworks and reference points
 
 The project draws on the following public frameworks and regulatory material:

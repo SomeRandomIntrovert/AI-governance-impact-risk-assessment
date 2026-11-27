@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="title desc">
+  <title id="title">AI Governance and Impact Risk Assessment</title>
+  <desc id="desc">Portfolio project banner showing a governance lifecycle from AI system context through impact assessment, risk evaluation, treatment, controls and monitoring.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/>
+      <stop offset="1" stop-color="#1c3150"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d6be"/>
+      <stop offset="1" stop-color="#7aa7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="520" rx="28" fill="url(#bg)"/>
+  <circle cx="1390" cy="80" r="210" fill="#7aa7ff" opacity=".07"/>
+  <circle cx="1300" cy="460" r="250" fill="#55d6be" opacity=".06"/>
+  <path d="M90 390 H1510" stroke="#9fb4ce" stroke-opacity=".18" stroke-width="2"/>
+  <text x="100" y="115" fill="#55d6be" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="5">INDEPENDENT PORTFOLIO PROJECT</text>
+  <text x="100" y="205" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">AI Governance &amp;</text>
+  <text x="100" y="275" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">Impact Risk Assessment</text>
+  <text x="102" y="330" fill="#c7d5e7" font-family="Arial, Helvetica, sans-serif" font-size="24">A structured, evidence-aware approach to responsible AI oversight</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+    <g transform="translate(105 420)">
+      <rect width="205" height="54" rx="27" fill="#223b59" stroke="#55d6be" stroke-opacity=".8"/>
+      <text x="102" y="34" fill="#eaf8f5">SYSTEM CONTEXT</text>
+    </g>
+    <path d="M320 447 H350" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M342 439 L352 447 L342 455" fill="none" stroke="#7aa7ff" stroke-width="3"/>
+    <g transform="translate(365 420)">
+      <rect width="205" height="54" rx="27" fill="#223b59" stroke="#55d6be" stroke-opacity=".8"/>
+      <text x="102" y="34" fill="#eaf8f5">IMPACT REVIEW</text>
+    </g>
+    <path d="M580 447 H610" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M602 439 L612 447 L602 455" fill="none" stroke="#7aa7ff" stroke-width="3"/>
+    <g transform="translate(625 420)">
+      <rect width="205" height="54" rx="27" fill="#223b59" stroke="#55d6be" stroke-opacity=".8"/>
+      <text x="102" y="34" fill="#eaf8f5">RISK EVALUATION</text>
+    </g>
+    <path d="M840 447 H870" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M862 439 L872 447 L862 455" fill="none" stroke="#7aa7ff" stroke-width="3"/>
+    <g transform="translate(885 420)">
+      <rect width="205" height="54" rx="27" fill="#223b59" stroke="#55d6be" stroke-opacity=".8"/>
+      <text x="102" y="34" fill="#eaf8f5">TREATMENT</text>
+    </g>
+    <path d="M1100 447 H1130" stroke="url(#accent)" stroke-width="3"/>
+    <path d="M1122 439 L1132 447 L1122 455" fill="none" stroke="#7aa7ff" stroke-width="3"/>
+    <g transform="translate(1145 420)">
+      <rect width="205" height="54" rx="27" fill="#223b59" stroke="#55d6be" stroke-opacity=".8"/>
+      <text x="102" y="34" fill="#eaf8f5">MONITOR &amp; REVIEW</text>
+    </g>
+  </g>
+  <text x="1495" y="105" fill="#9fb4ce" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="end">ISO/IEC 42001  •  EU AI Act  •  NIST AI RMF</text>
+</svg>
